@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ShiftTime – Zeiterfassung: Arbeitszeiten, Schichten, Abwesenheiten, Termine und Verdienst übersichtlich planen und dokumentieren.">
+  <title>ShiftTime – Zeiterfassung</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #07111f;
+      --surface: #101d2f;
+      --surface-light: #172941;
+      --text: #f4f8ff;
+      --muted: #b6c5d9;
+      --primary: #4da3ff;
+      --accent: #35d09f;
+      --border: rgba(255, 255, 255, 0.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(77, 163, 255, 0.22), transparent 34rem),
+        linear-gradient(145deg, #07111f, #0b1728 55%, #07111f);
+      line-height: 1.6;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      background: rgba(7, 17, 31, 0.72);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 750;
+      font-size: 1.25rem;
+    }
+
+    .logo {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      color: #06111d;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      box-shadow: 0 10px 30px rgba(77, 163, 255, 0.22);
+      font-size: 1.4rem;
+    }
+
+    .hero {
+      padding: 84px 0 58px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+    }
+
+    h1 {
+      margin: 14px auto 18px;
+      max-width: 820px;
+      font-size: clamp(2.3rem, 6vw, 4.6rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p {
+      max-width: 730px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.3vw, 1.25rem);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      padding: 22px 0 64px;
+    }
+
+    .card {
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(23, 41, 65, 0.9), rgba(16, 29, 47, 0.9));
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+    }
+
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .drive {
+      margin-bottom: 64px;
+      padding: 32px;
+      border: 1px solid rgba(53, 208, 159, 0.28);
+      border-radius: 24px;
+      background: rgba(53, 208, 159, 0.07);
+    }
+
+    .drive h2 { margin-top: 0; }
+    .drive p { color: var(--muted); }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      background: var(--primary);
+      color: #06111d;
+    }
+
+    .button.secondary {
+      color: var(--text);
+      background: var(--surface-light);
+      border: 1px solid var(--border);
+    }
+
+    footer {
+      padding: 28px 0 42px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer p { margin: 5px 0; }
+
+    @media (max-width: 780px) {
+      .hero { padding-top: 58px; }
+      .grid { grid-template-columns: 1fr; }
+      .drive { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <span class="logo" aria-hidden="true">◷</span>
+      <span>ShiftTime – Zeiterfassung</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Arbeitszeit einfach im Blick</div>
+      <h1>Erfassen. Planen. Auswerten.</h1>
+      <p>ShiftTime unterstützt dich bei Arbeitszeiten, Schichtplanung, Abwesenheiten, Kalenderterminen sowie der Berechnung von Überstunden, Lohn und Zuschlägen.</p>
+    </section>
+
+    <section class="grid" aria-label="Funktionen">
+      <article class="card">
+        <h2>Zeiterfassung</h2>
+        <p>Kommen- und Gehen-Zeiten, Pausen, Überstunden und individuelle Arbeitswochen übersichtlich dokumentieren.</p>
+      </article>
+      <article class="card">
+        <h2>Planung und Kalender</h2>
+        <p>Schichten, Urlaub, Krankheit, weitere Abwesenheiten und persönliche Termine an einem Ort verwalten.</p>
+      </article>
+      <article class="card">
+        <h2>Auswertung und Export</h2>
+        <p>Arbeitszeit, Verdienst und Zuschläge auswerten und bei Bedarf als PDF, CSV oder JSON exportieren.</p>
+      </article>
+    </section>
+
+    <section class="drive">
+      <h2>Optionales Google-Drive-Backup</h2>
+      <p>Auf Wunsch kann ShiftTime deine App-Daten in einem ausschließlich für die App vorgesehenen, nicht öffentlich sichtbaren Bereich deines Google Drive sichern und von dort wiederherstellen. Die Verbindung wird nur nach deiner ausdrücklichen Auswahl eines Google-Kontos hergestellt. ShiftTime liest keine persönlichen Dateien aus deinem Google Drive und betreibt keinen eigenen Server für deine Arbeitszeitdaten. Du kannst die Verbindung jederzeit in der App trennen.</p>
+      <div class="actions">
+        <a class="button" href="datenschutz.html">Datenschutzerklärung</a>
+        <a class="button secondary" href="mailto:shifttimezeiterfassung@gmail.com">Kontakt aufnehmen</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>ShiftTime – Zeiterfassung</strong></p>
+      <p>Verantwortlich: Vitali Such · Ennigerloh, Deutschland</p>
+      <p>E-Mail: <a href="mailto:shifttimezeiterfassung@gmail.com">shifttimezeiterfassung@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
